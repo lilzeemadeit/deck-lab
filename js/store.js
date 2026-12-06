@@ -192,7 +192,7 @@ export async function stopSharing() {
   commit(s => { s.wish.shareId = null; });
 }
 export async function fetchShared(id) {
-  const { data, error } = await sb.from("shared_lists").select("data, updated_at").eq("id", id).maybeSingle();
+  const { data, error } = await sb.rpc("get_shared_list", { list_id: id }).maybeSingle();
   if (error) throw error; return data;
 }
 
