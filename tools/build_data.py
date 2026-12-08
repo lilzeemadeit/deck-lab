@@ -221,7 +221,9 @@ for base in sorted(by_base, key=sort_key):
     if trg: tags.append("trigger")
     rec = {
         "i": base, "n": main["name"], "c": main["category"][0], "co": main["colors"],
-        "k": main["cost"], "p": main["power"], "ct": main["counter"],
+        # the source leaves 0-cost events blank; leaders have no cost
+        "k": main["cost"] if main["cost"] is not None or main["category"] == "Leader" else 0,
+        "p": main["power"], "ct": main["counter"],
         "a": main["attributes"] or [], "t": main["types"], "e": eff, "tr": trg,
         "r": RAR.get(main["rarity"], main["rarity"]), "s": pack_label(main["pack_id"]), "sn": pack_name(main["pack_id"]),
         "b": max(blocks) if blocks else None, "v": variants, "g": tags,
