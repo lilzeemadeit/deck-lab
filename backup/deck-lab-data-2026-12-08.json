@@ -1,0 +1,38 @@
+{
+  "_note": "Backup of Deck Lab's synced data, saved Dec 8 2026 before the Deck Lab Supabase project was retired. Decks and lists are complete. The 'photos' setting (a long list of photo links/data) was left out; the 3 background photos are listed under backgroundPhotos.",
+  "accounts": {
+    "zeetheshoppingbee": {
+      "v": 1,
+      "buy": {"mode": "own", "decks": {}},
+      "rev": 0,
+      "gone": [],
+      "wish": {"items": [], "lists": [], "shareId": null},
+      "decks": [
+        {"id": "zbytqk6ak53y", "fav": false, "name": "Saint Gunko deck", "cards": {"OP13-089": 1, "OP13-091": 1, "OP13-096": 1, "OP15-078": 4, "OP18-064": 4, "OP18-065": 3, "OP18-083": 3, "OP18-084": 4, "OP18-085": 4, "OP18-088": 3, "OP18-093": 6, "OP18-095": 4, "OP18-096": 4, "OP18-097": 4, "OP18-119": 4}, "track": false, "leader": "OP18-060", "created": 1796229319390, "updated": 1796229319390},
+        {"id": "f18q64rz3uh2", "fav": false, "name": "Tony Tony.Chopper deck", "cards": {"OP05-034": 1, "OP13-007": 1}, "track": false, "leader": "OP08-001", "created": 1794470001158, "updated": 1794472408685},
+        {"id": "6tmlr09tl9ei", "fav": false, "name": "Tony Tony.Chopper deck", "cards": {"P-101": 1, "EB01-006": 4, "EB02-003": 3, "EB02-016": 4, "EB02-017": 2, "EB04-018": 2, "OP08-007": 4, "OP08-010": 3, "OP08-013": 4, "OP08-014": 4, "OP08-015": 3, "OP08-016": 4, "OP08-018": 1, "OP13-030": 3, "OP14-031": 2, "ST21-010": 2, "ST30-012": 4}, "track": false, "leader": "OP08-001", "created": 1794470813658, "updated": 1794470813658}
+      ],
+      "owned": {},
+      "recent": [],
+      "updated": 1796229319390,
+      "settings": {"bg": "photo", "blur": 3, "veil": 15}
+    },
+    "z.o_o (iCloud)": {
+      "v": 1,
+      "buy": {"mode": "own", "decks": {}},
+      "rev": 1,
+      "gone": [],
+      "wish": {"items": [], "lists": [], "shareId": null},
+      "decks": [],
+      "owned": {},
+      "recent": [],
+      "updated": 1796353173888,
+      "settings": {"bg": "sky", "blur": 6, "veil": 15, "photo": null, "photos": []}
+    }
+  },
+  "backgroundPhotos": [
+    "https://zibtxtcuexvrtjarqujp.supabase.co/storage/v1/object/public/backgrounds/54e68f07-e6f8-456e-a935-0f11bad9a2a7/e5mwqmmph4q6.jpg",
+    "https://zibtxtcuexvrtjarqujp.supabase.co/storage/v1/object/public/backgrounds/54e68f07-e6f8-456e-a935-0f11bad9a2a7/nm6mz52sh4pd.jpg",
+    "https://zibtxtcuexvrtjarqujp.supabase.co/storage/v1/object/public/backgrounds/54e68f07-e6f8-456e-a935-0f11bad9a2a7/oied4v4hh4rh.jpg"
+  ]
+}
